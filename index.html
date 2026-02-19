@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday GG ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Music Player -->
+<audio id="track" src="images/paro.mp3"></audio>
+<div id="musicControls">
+    <button onclick="toggleMusic()">🎵 Play / Pause</button>
+</div>
+
+<!-- Hero Intro -->
+<section id="hero">
+    <div class="overlay"></div>
+    <h1>Happy Birthday, Gungun (GG) ❤️</h1>
+    <p>Today is your day – and I love you more with every moment ❤️</p>
+    <button onclick="scrollToSection('gallery')">See Our Moments 💫</button>
+</section>
+
+<!-- Photo Gallery -->
+<section id="gallery">
+    <h2>Our Memories 📸</h2>
+    <div class="carousel">
+        <img src="images/photo1.jpg" alt="Memory 1" onclick="openLightbox(this)">
+        <img src="images/photo2.jpg" alt="Memory 2" onclick="openLightbox(this)">
+        <img src="images/photo3.jpg" alt="Memory 3" onclick="openLightbox(this)">
+        <img src="images/Photo4.jpg" alt="Memory 4" onclick="openLightbox(this)">
+        <img src="images/Photo5.jpg" alt="MEmory 5" onclick="openLightbox(this)">
+    </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="">
+</div>
+
+<!-- Love Message -->
+<section id="message">
+    <h2>My Heartfelt Message 💌</h2>
+    <p class="typing"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
